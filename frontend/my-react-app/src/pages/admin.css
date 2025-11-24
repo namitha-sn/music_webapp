@@ -1,0 +1,131 @@
+.admin-container {
+  background: #111;
+  min-height: 100vh;
+  color: white;
+  padding: 40px;
+  font-family: "Poppins", sans-serif;
+}
+.admin-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: #1db954;
+}
+.add-container {
+  background: #181818;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+  width: 420px;
+}
+.add-container input {
+  width: 100%;
+  padding: 10px 0px;
+  margin: 8px 0;
+  border: none;
+  outline: none;
+  background: #222;
+  color: white;
+  border-radius: 6px;
+}
+.song-btn11{
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;  
+}
+.song-btn11:hover{
+background-color: lightcoral;
+}
+.add-btn {
+  position: relative;
+  margin: 15px 0;
+}
+
+/* Input Styling */
+.add-btn input {
+  width: 100%;
+  padding: 18px 0px 6px; /* space for floating label */
+  background: #222;
+  border: 1px solid #444;
+  border-radius: 6px;
+  outline: none;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+.add-btn label {
+  position: absolute;
+  left: 12px;
+  top: -10px;
+  color: #888;
+  font-size: 15px;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+  top: -6px;
+  font-size: 12px;
+  color: #1db954;
+  background: #111;
+  padding: 0 5px;
+}
+
+
+.add-btn input:focus {
+  border-color: #1db954;
+}
+.admin-table {
+  width: 100%;
+  margin-top: 30px;
+  border-collapse: collapse;
+  background: #181818;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.admin-table th {
+  background: #1db954;
+  padding: 12px;
+  font-weight: 600;
+  color: black;
+}
+.admin-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #333;
+}
+
+.admin-table tr:hover {
+  background: #222;
+}
+
+.action-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 5px 5px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.edit-btn {
+  background: #ffaa00;
+  
+}
+
+.edit-btn:hover {
+  background: #dd8d00;
+}
+
+.delete-btn {
+  background: #ff4c4c;
+  
+}
+
+.delete-btn:hover {
+  background: #d93636;
+}

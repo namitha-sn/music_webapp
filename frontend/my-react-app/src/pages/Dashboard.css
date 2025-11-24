@@ -1,0 +1,85 @@
+.dashboard-container {
+  background: #111;
+  min-height: 100vh;
+  color: white;
+  padding: 40px;
+  font-family: "Poppins", sans-serif;
+}
+
+.dashboard-title {
+  font-size: 38px;
+  font-weight: 700;
+  color: #1db954;
+}
+.stats-card {
+  background: #181818;
+  padding: 20px;
+  margin-top: 25px;
+  width: 280px;
+  border-radius: 12px;
+  border: 1px solid #222;
+}
+
+.stats-card p {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.actions {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+}
+
+
+ .action-btn{
+    background-color:#17a846;
+    border:none;
+    padding: 9px 15px;
+    color: white;
+    border-radius:8px;
+    cursor: pointer;
+ }
+
+.action-btn:hover {
+  background: #17a846;
+  transform: scale(1.05);
+}
+.logout-btn{
+    background-color:black;
+    border:none;
+    padding: 9px 15px;
+    color: white;
+    border-radius:8px;
+    transition: 0.2s ease-in-out;
+}
+.logout-btn:hover {
+  background: grey;
+  transform: scale(1.05);
+}
+.songs-btn{
+    background-color:black;
+    border:none;
+   padding: 5px 6px;
+    color: white;
+    border-radius:8px;
+    text-decoration: none;
+    transition: 0.2s ease-in-out;
+}
+.songs-btn:hover {
+  background: grey;
+  transform: scale(1.05);
+}
+.playlist-btn{
+   background-color:black;
+    border:none;
+    padding: 5px 6px;
+    color: white;
+    border-radius:8px;
+    text-decoration: none;
+    transition: 0.2s ease-in-out;
+} 
+.playlist-btn:hover {
+  background: grey;
+  transform: scale(1.05);
+}
